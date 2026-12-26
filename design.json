@@ -1,0 +1,33 @@
+{
+  "workspace": "crystal-ui",
+  "activePageId": "agentic-chat",
+  "pages": [
+    {
+      "id": "website",
+      "name": "website",
+      "ext": ".html"
+    },
+    {
+      "id": "agentic-chat",
+      "name": "agentic chat",
+      "ext": ".tsx"
+    },
+    {
+      "id": "billing",
+      "name": "billing",
+      "ext": ".tsx"
+    },
+    {
+      "id": "home",
+      "name": "home",
+      "ext": ".tsx"
+    },
+    {
+      "id": "settings",
+      "name": "settings",
+      "ext": ".tsx"
+    }
+  ],
+  "items": {},
+  "screenEdits": {}
+}
